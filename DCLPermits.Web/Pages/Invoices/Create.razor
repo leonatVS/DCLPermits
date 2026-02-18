@@ -1,0 +1,26 @@
+@page "/invoices/create"
+@inject DCLData.Services.IInvoiceService InvoiceService
+@inject NavigationManager Nav
+
+<h3>Create Invoice</h3>
+
+<EditForm Model="invoice" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">Invoice Number</label>
+        <InputText class="form-control" @bind-Value="invoice.InvoiceNumber" />
+    </div>
+    <button class="btn btn-primary" type="submit">Create</button>
+    <a class="btn btn-secondary" href="/invoices/list">Cancel</a>
+</EditForm>
+
+@code {
+    private DCLData.InvoiceData invoice = new DCLData.InvoiceData();
+
+    private async Task HandleValidSubmit()
+    {
+        var id = await InvoiceService.CreateAsync(invoice);
+        Nav.NavigateTo($"/invoices/edit/{id}");
+    }
+}

@@ -1,0 +1,42 @@
+@page "/permits/edit/{Id:int}"
+@inject DCLData.Services.IPermitService PermitService
+@inject NavigationManager Nav
+@code { [Parameter] public int Id { get; set; } }
+
+<h3>Edit Permit</h3>
+
+@if (permit == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="permit" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-3">
+            <label class="form-label">Dock ID</label>
+            <InputText class="form-control" @bind-Value="permit.DockID" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save</button>
+        <a class="btn btn-secondary" href="/permits/list">Cancel</a>
+    </EditForm>
+}
+
+@code {
+    private DCLData.PermitData? permit;
+
+    protected override async Task OnInitializedAsync()
+    {
+        permit = await PermitService.GetByIdAsync(Id);
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (permit != null)
+        {
+            await PermitService.UpdateAsync(permit);
+            Nav.NavigateTo("/permits/list");
+        }
+    }
+}

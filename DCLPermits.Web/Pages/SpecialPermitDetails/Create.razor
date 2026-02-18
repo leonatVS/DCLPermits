@@ -1,0 +1,26 @@
+@page "/special-details/create"
+@inject DCLData.Services.ISpecialPermitDetailService DetailService
+@inject NavigationManager Nav
+
+<h3>Create Special Detail</h3>
+
+<EditForm Model="item" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">SpecialPermitKey</label>
+        <InputNumber class="form-control" @bind-Value="item.SpecialPermitKey" />
+    </div>
+    <button class="btn btn-primary" type="submit">Create</button>
+    <a class="btn btn-secondary" href="/special-details/list">Cancel</a>
+</EditForm>
+
+@code {
+    private DCLData.SpecialPermitDetailData item = new DCLData.SpecialPermitDetailData();
+
+    private async Task HandleValidSubmit()
+    {
+        var id = await DetailService.CreateAsync(item);
+        Nav.NavigateTo($"/special-details/edit/{id}");
+    }
+}

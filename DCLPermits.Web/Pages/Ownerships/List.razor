@@ -1,0 +1,47 @@
+@page "/ownerships/list"
+@inject DCLData.Services.IOwnershipService OwnershipService
+
+<h3>Ownerships</h3>
+<p><a class="btn btn-primary" href="/ownerships/create">New Ownership</a></p>
+
+@if (items == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (items.Count == 0)
+{
+    <p><em>No ownerships found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var o in items)
+            {
+                <tr>
+                    <td>@o.OwnKey</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/ownerships/edit/@o.OwnKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(o.OwnKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.OwnershipData>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await OwnershipService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await OwnershipService.DeleteAsync(id);
+        items = await OwnershipService.GetAllAsync();
+    }
+}

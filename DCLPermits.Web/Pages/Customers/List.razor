@@ -1,0 +1,50 @@
+@page "/customers/list"
+@inject DCLData.Services.ICustomerService CustomerService
+
+<h3>Customers</h3>
+<p><a class="btn btn-primary" href="/customers/create">New Customer</a></p>
+
+@if (customers == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (customers.Count == 0)
+{
+    <p><em>No customers found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>Organization</th><th>First</th><th>Last</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var c in customers)
+            {
+                <tr>
+                    <td>@c.CustKey</td>
+                    <td>@c.CustOrganization</td>
+                    <td>@c.CustFName</td>
+                    <td>@c.CustLName</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/customers/edit/@c.CustKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(c.CustKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.CustomerData>? customers;
+
+    protected override async Task OnInitializedAsync()
+    {
+        customers = await CustomerService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await CustomerService.DeleteAsync(id);
+        customers = await CustomerService.GetAllAsync();
+    }
+}

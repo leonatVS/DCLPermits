@@ -1,0 +1,48 @@
+@page "/violations/list"
+@inject DCLData.Services.IViolationService ViolationService
+
+<h3>Violations</h3>
+<p><a class="btn btn-primary" href="/violations/create">New Violation</a></p>
+
+@if (items == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (items.Count == 0)
+{
+    <p><em>No violations found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>Code</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var v in items)
+            {
+                <tr>
+                    <td>@v.ViolationKey</td>
+                    <td>@v.ViolationCode</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/violations/edit/@v.ViolationKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(v.ViolationKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.ViolationData>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await ViolationService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await ViolationService.DeleteAsync(id);
+        items = await ViolationService.GetAllAsync();
+    }
+}

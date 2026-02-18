@@ -1,0 +1,26 @@
+@page "/violations/create"
+@inject DCLData.Services.IViolationService ViolationService
+@inject NavigationManager Nav
+
+<h3>Create Violation</h3>
+
+<EditForm Model="item" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">Code</label>
+        <InputText class="form-control" @bind-Value="item.ViolationCode" />
+    </div>
+    <button class="btn btn-primary" type="submit">Create</button>
+    <a class="btn btn-secondary" href="/violations/list">Cancel</a>
+</EditForm>
+
+@code {
+    private DCLData.ViolationData item = new DCLData.ViolationData();
+
+    private async Task HandleValidSubmit()
+    {
+        var id = await ViolationService.CreateAsync(item);
+        Nav.NavigateTo($"/violations/edit/{id}");
+    }
+}

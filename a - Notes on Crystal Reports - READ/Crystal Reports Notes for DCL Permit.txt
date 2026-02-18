@@ -1,0 +1,19 @@
+﻿
+Date 5/30/2025
+
+                        Notes on Crystal Reports Issues with the DCL Permit Application
+                        
+This document contains notes on issues encountered with Crystal Reports in the context of the DCL Permit Application. It is intended to provide insights and solutions for common problems faced during report generation.
+
+1. **Crystal Reports Version Compatibility**:
+   - Ensure that the version of Crystal Reports being used is compatible with the DCL Permit Application database schema.
+  
+2.  See Folder that contain the Crystal Report runtime MSI .
+
+     Folder Name: \\dnr-nas.langroup.dnr.md\Transfer\Leon\Crystal Report
+
+
+3. The DCL Permit application requires the installation (and sometimes the re-installation) of the Crystal report runtime MSI named: CRRuntime_32bit_13_0_15.msi.
+
+
+4. The Crystal Report VS .rpt design requires the installation (and sometimes the re-installation) of the Crystal Report VS EXE named: CRforVS6413SP34_0-80007712.EXE.

@@ -1,0 +1,48 @@
+@page "/invoices/list"
+@inject DCLData.Services.IInvoiceService InvoiceService
+
+<h3>Invoices</h3>
+<p><a class="btn btn-primary" href="/invoices/create">New Invoice</a></p>
+
+@if (invoices == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (invoices.Count == 0)
+{
+    <p><em>No invoices found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>Number</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var i in invoices)
+            {
+                <tr>
+                    <td>@i.InvoiceKey</td>
+                    <td>@i.InvoiceNumber</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/invoices/edit/@i.InvoiceKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(i.InvoiceKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.InvoiceData>? invoices;
+
+    protected override async Task OnInitializedAsync()
+    {
+        invoices = await InvoiceService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await InvoiceService.DeleteAsync(id);
+        invoices = await InvoiceService.GetAllAsync();
+    }
+}

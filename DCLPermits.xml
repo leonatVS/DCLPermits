@@ -1,0 +1,451 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+DCLPermits
+</name>
+</assembly>
+<members>
+<member name="T:DCLPermits.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:DCLPermits.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:DCLPermits.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:DCLPermits.My.Resources.Resources.hiking">
+<summary>
+  Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+</summary>
+</member>
+<member name="T:DCLPermits.CDReport">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:DCLPermits.CDReport.uspCDReprintDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.CDReport.uspCDReprintRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.CDReport.uspCDReprintRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.CDReportTableAdapters.uspCDReprintTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRegularItemDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspCustomerYearDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPaymentsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPermitRenewalReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLatePaymentsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPropertyOwners4RptDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsDetailSubReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.TblRegularPermitDetailDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspStickerLetterDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddressDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddress_ActiveInactiveDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspTypeAReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getVwPropMapParcelDocReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspBouysReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRegularItemRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspCustomerYearRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPaymentsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPermitRenewalReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLatePaymentsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPropertyOwners4RptRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsDetailSubReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.TblRegularPermitDetailRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspStickerLetterRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddressRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddress_ActiveInactiveRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspTypeAReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getVwPropMapParcelDocReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspBouysReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRegularItemRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspCustomerYearRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPaymentsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPermitRenewalReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLatePaymentsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.vwPropertyOwners4RptRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsDetailSubReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.TblRegularPermitDetailRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getRenewalPermitsReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspStickerLetterRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddressRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspLakeAddress_ActiveInactiveRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspTypeAReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.getVwPropMapParcelDocReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReports.uspBouysReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.getRegularItemTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspCustomerYearTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.vwPaymentsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.vwPermitRenewalReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspLatePaymentsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.vwPropertyOwners4RptTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.getRenewalPermitsDetailSubReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.TblRegularPermitDetailTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.getRenewalPermitsReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspStickerLetterTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspLakeAddressTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspLakeAddress_ActiveInactiveTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspTypeAReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.getVwPropMapParcelDocReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.DataSetReportsTableAdapters.uspBouysReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.PropertiesWithOwners">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:DCLPermits.PropertiesWithOwners.vwPropertyOwnersDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.PropertiesWithOwners.vwPropertyOwnersRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.PropertiesWithOwners.vwPropertyOwnersRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.PropertiesWithOwnersTableAdapters.vwPropertyOwnersTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsDetailSubReportDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.uspGetRenewalReportDataDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsDetailSubReportRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.uspGetRenewalReportDataRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.getRenewalPermitsDetailSubReportRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingData.uspGetRenewalReportDataRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingDataTableAdapters.getRenewalPermitsReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingDataTableAdapters.getRenewalPermitsDetailSubReportTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:DCLPermits.ReportingDataTableAdapters.uspGetRenewalReportDataTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+</members>
+</doc>

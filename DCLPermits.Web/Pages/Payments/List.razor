@@ -1,0 +1,48 @@
+@page "/payments/list"
+@inject DCLData.Services.IPaymentService PaymentService
+
+<h3>Payments</h3>
+<p><a class="btn btn-primary" href="/payments/create">New Payment</a></p>
+
+@if (payments == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (payments.Count == 0)
+{
+    <p><em>No payments found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>Amount</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var p in payments)
+            {
+                <tr>
+                    <td>@p.PaymentKey</td>
+                    <td>@p.AmountPaid</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/payments/edit/@p.PaymentKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(p.PaymentKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.PaymentData>? payments;
+
+    protected override async Task OnInitializedAsync()
+    {
+        payments = await PaymentService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await PaymentService.DeleteAsync(id);
+        payments = await PaymentService.GetAllAsync();
+    }
+}

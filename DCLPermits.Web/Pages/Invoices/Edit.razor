@@ -1,0 +1,42 @@
+@page "/invoices/edit/{Id:int}"
+@inject DCLData.Services.IInvoiceService InvoiceService
+@inject NavigationManager Nav
+@code { [Parameter] public int Id { get; set; } }
+
+<h3>Edit Invoice</h3>
+
+@if (invoice == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="invoice" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-3">
+            <label class="form-label">Invoice Number</label>
+            <InputText class="form-control" @bind-Value="invoice.InvoiceNumber" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save</button>
+        <a class="btn btn-secondary" href="/invoices/list">Cancel</a>
+    </EditForm>
+}
+
+@code {
+    private DCLData.InvoiceData? invoice;
+
+    protected override async Task OnInitializedAsync()
+    {
+        invoice = await InvoiceService.GetByIdAsync(Id);
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (invoice != null)
+        {
+            await InvoiceService.UpdateAsync(invoice);
+            Nav.NavigateTo("/invoices/list");
+        }
+    }
+}

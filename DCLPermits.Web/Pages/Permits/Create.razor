@@ -1,0 +1,26 @@
+@page "/permits/create"
+@inject DCLData.Services.IPermitService PermitService
+@inject NavigationManager Nav
+
+<h3>Create Permit</h3>
+
+<EditForm Model="permit" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">Dock ID</label>
+        <InputText class="form-control" @bind-Value="permit.DockID" />
+    </div>
+    <button class="btn btn-primary" type="submit">Create</button>
+    <a class="btn btn-secondary" href="/permits/list">Cancel</a>
+</EditForm>
+
+@code {
+    private DCLData.PermitData permit = new DCLData.PermitData();
+
+    private async Task HandleValidSubmit()
+    {
+        var id = await PermitService.CreateAsync(permit);
+        Nav.NavigateTo($"/permits/edit/{id}");
+    }
+}

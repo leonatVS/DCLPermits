@@ -1,0 +1,48 @@
+@page "/surveys/list"
+@inject DCLData.Services.ISurveyService SurveyService
+
+<h3>Surveys</h3>
+<p><a class="btn btn-primary" href="/surveys/create">New Survey</a></p>
+
+@if (items == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (items.Count == 0)
+{
+    <p><em>No surveys found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>Year</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var s in items)
+            {
+                <tr>
+                    <td>@s.SurveyKey</td>
+                    <td>@s.SurveyYear</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/surveys/edit/@s.SurveyKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(s.SurveyKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.SurveyData>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await SurveyService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await SurveyService.DeleteAsync(id);
+        items = await SurveyService.GetAllAsync();
+    }
+}

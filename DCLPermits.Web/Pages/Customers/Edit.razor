@@ -1,0 +1,50 @@
+@page "/customers/edit/{Id:int}"
+@inject DCLData.Services.ICustomerService CustomerService
+@inject NavigationManager Nav
+@code { [Parameter] public int Id { get; set; } }
+
+<h3>Edit Customer</h3>
+
+@if (customer == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="customer" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-3">
+            <label class="form-label">Organization</label>
+            <InputText class="form-control" @bind-Value="customer.CustOrganization" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">First Name</label>
+            <InputText class="form-control" @bind-Value="customer.CustFName" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Last Name</label>
+            <InputText class="form-control" @bind-Value="customer.CustLName" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save</button>
+        <a class="btn btn-secondary" href="/customers/list">Cancel</a>
+    </EditForm>
+}
+
+@code {
+    private DCLData.CustomerData? customer;
+
+    protected override async Task OnInitializedAsync()
+    {
+        customer = await CustomerService.GetByIdAsync(Id);
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (customer != null)
+        {
+            await CustomerService.UpdateAsync(customer);
+            Nav.NavigateTo("/customers/list");
+        }
+    }
+}

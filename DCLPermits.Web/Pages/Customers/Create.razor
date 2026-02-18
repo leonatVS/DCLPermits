@@ -1,0 +1,34 @@
+@page "/customers/create"
+@inject DCLData.Services.ICustomerService CustomerService
+@inject NavigationManager Nav
+
+<h3>Create Customer</h3>
+
+<EditForm Model="customer" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">Organization</label>
+        <InputText class="form-control" @bind-Value="customer.CustOrganization" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">First Name</label>
+        <InputText class="form-control" @bind-Value="customer.CustFName" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Last Name</label>
+        <InputText class="form-control" @bind-Value="customer.CustLName" />
+    </div>
+    <button class="btn btn-primary" type="submit">Create</button>
+    <a class="btn btn-secondary" href="/customers/list">Cancel</a>
+</EditForm>
+
+@code {
+    private DCLData.CustomerData customer = new DCLData.CustomerData();
+
+    private async Task HandleValidSubmit()
+    {
+        var id = await CustomerService.CreateAsync(customer);
+        Nav.NavigateTo($"/customers/edit/{id}");
+    }
+}

@@ -1,0 +1,42 @@
+@page "/payments/edit/{Id:int}"
+@inject DCLData.Services.IPaymentService PaymentService
+@inject NavigationManager Nav
+@code { [Parameter] public int Id { get; set; } }
+
+<h3>Edit Payment</h3>
+
+@if (payment == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="payment" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-3">
+            <label class="form-label">Amount</label>
+            <InputNumber class="form-control" @bind-Value="payment.AmountPaid" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save</button>
+        <a class="btn btn-secondary" href="/payments/list">Cancel</a>
+    </EditForm>
+}
+
+@code {
+    private DCLData.PaymentData? payment;
+
+    protected override async Task OnInitializedAsync()
+    {
+        payment = await PaymentService.GetByIdAsync(Id);
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (payment != null)
+        {
+            await PaymentService.UpdateAsync(payment);
+            Nav.NavigateTo("/payments/list");
+        }
+    }
+}

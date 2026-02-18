@@ -1,0 +1,48 @@
+@page "/regular-details/list"
+@inject DCLData.Services.IRegularPermitDetailService DetailService
+
+<h3>Regular Permit Details</h3>
+<p><a class="btn btn-primary" href="/regular-details/create">New Detail</a></p>
+
+@if (items == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (items.Count == 0)
+{
+    <p><em>No details found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>PermitKey</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var d in items)
+            {
+                <tr>
+                    <td>@d.RegularPermitDetailKey</td>
+                    <td>@d.RegularPermitKey</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/regular-details/edit/@d.RegularPermitDetailKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(d.RegularPermitDetailKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.RegularPermitDetailData>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await DetailService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await DetailService.DeleteAsync(id);
+        items = await DetailService.GetAllAsync();
+    }
+}

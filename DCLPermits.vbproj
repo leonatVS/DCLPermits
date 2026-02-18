@@ -1,0 +1,692 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="14.0">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5B44FE54-85C3-425F-AC85-1769A8827AB4}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>Resource\hiking.ico</ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>DCLPermits</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>true</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>DCLPermits</RootNamespace>
+    <StartupObject>DCLPermits.My.MyApplication</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>WindowsForms</MyType>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <ManifestCertificateThumbprint>EC10D698193C469152D7702668964EE3565E356F</ManifestCertificateThumbprint>
+    <ManifestKeyFile>DCLPermits_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>true</GenerateManifests>
+    <SignManifests>false</SignManifests>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <PublishUrl>http://its0088204.langroup.dnr.md/DCLPermits/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>true</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <SupportUrl>http://its0088204.langroup.dnr.md/DCLPermits/support.htm</SupportUrl>
+    <ProductName>Deep Creek Lake Permits</ProductName>
+    <PublisherName>Maryland Department of Natural Resources - ITS</PublisherName>
+    <MinimumRequiredVersion>1.0.0.0</MinimumRequiredVersion>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>DCLPermits.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>DCLPermits.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ApplicationBlocks.Data, Version=2.0.0.0, Culture=neutral, PublicKeyToken=e3d41f8caf0c7c94, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.ApplicationBlocks.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.ApplicationBlocks.Data" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="bin\DCLPermits.exe.config" />
+    <None Include="bin\DCLPermits.vshost.exe.config" />
+    <None Include="DCLPermits.Core\DCLPermits.Core.csproj" />
+    <None Include="DCLPermits.Web\App.razor" />
+    <None Include="DCLPermits.Web\appsettings.json" />
+    <None Include="DCLPermits.Web\DCLPermits.Web.csproj" />
+    <None Include="DCLPermits.Web\Pages\Customers.razor" />
+    <None Include="DCLPermits.Web\Pages\Customers\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Customers\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Customers\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Index.razor" />
+    <None Include="DCLPermits.Web\Pages\Invoices\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Invoices\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Invoices\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Ownerships\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Ownerships\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Ownerships\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Payments\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Payments\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Payments\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Permits\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Permits\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Permits\List.razor" />
+    <None Include="DCLPermits.Web\Pages\RegularPermitDetails\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\RegularPermitDetails\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\RegularPermitDetails\List.razor" />
+    <None Include="DCLPermits.Web\Pages\SpecialPermitDetails\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\SpecialPermitDetails\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Surveys\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Surveys\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Surveys\List.razor" />
+    <None Include="DCLPermits.Web\Pages\Violations\Create.razor" />
+    <None Include="DCLPermits.Web\Pages\Violations\Edit.razor" />
+    <None Include="DCLPermits.Web\Pages\Violations\List.razor" />
+    <None Include="DCLPermits.Web\Pages\_Host.cshtml" />
+    <None Include="DCLPermits.Web\Pages\_Imports.razor" />
+    <None Include="DCLPermits.Web\Shared\MainLayout.razor" />
+    <None Include="DCLPermits.Web\Shared\NavMenu.razor" />
+    <None Include="DCLPermits_TemporaryKey.pfx" />
+    <None Include="Reports\CDReport.xsc">
+      <DependentUpon>CDReport.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\CDReport.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CDReport.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Reports\CDReport.xss">
+      <DependentUpon>CDReport.xsd</DependentUpon>
+    </None>
+    <None Include="AuxMods\DCLPerm.adp" />
+    <None Include="AuxMods\DCLPermHelp.doc" />
+    <None Include="AuxMods\DeployDCLP.bat" />
+    <None Include="Reports\DataSetReports.xsc">
+      <DependentUpon>DataSetReports.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSetReports.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetReports.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Reports\DataSetReports.xss">
+      <DependentUpon>DataSetReports.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Reports\Bouys.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Bouys.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\CDReport.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CDReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CDReprint.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CDReprint.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\CusomerBrowse.Designer.vb">
+      <DependentUpon>CusomerBrowse.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CusomerBrowse.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Classes\CustomerDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Forms\CustomerEdit.Designer.vb">
+      <DependentUpon>CustomerEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CustomerEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\DataSetReports.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetReports.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSetReports.vb">
+      <DependentUpon>DataSetReports.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DCLPEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DCLPMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Classes\DNRUtility.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Reports\CrystalViewer.Designer.vb">
+      <DependentUpon>CrystalViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CrystalViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\FeeSchedule.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FeeSchedule.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\HelpForm.Designer.vb">
+      <DependentUpon>HelpForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\HelpForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\LakeAddress.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LakeAddress.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\LakeAddress_ActiveInactive.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LakeAddress_ActiveInactive.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\LateNoticeReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LateNoticeReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\MailingLabels.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MailingLabels.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Payments.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Payments.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\PropertyListing.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PropertyListing.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\ReferenceEditForm.Designer.vb">
+      <DependentUpon>ReferenceEditForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ReferenceEditForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RegularPermitEdit.Designer.vb">
+      <DependentUpon>RegularPermitEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RegularPermitEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\PropMapParcelDoc.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PropMapParcelDoc.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\RenewalPermitNotUsed.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RenewalPermitNotUsed.rpt</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="Reports\RenewalPermit2NotUsed.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RenewalPermit2NotUsed.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\RenewalPermit3.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RenewalPermit3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportingData.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReportingData.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportPicker.Designer.vb">
+      <DependentUpon>ReportPicker.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportPicker.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\rptLaunchRampAndService.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLaunchRampAndService.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\StickerLetter.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>StickerLetter.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\TypeA.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TypeA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RichTextBoxPrintCtrl.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SelectCustomer.Designer.vb">
+      <DependentUpon>SelectCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SelectCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Invoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Classes\InvoiceDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\OwnershipDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\PaymentDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\PermitsDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\PropertyDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\RegPermitDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\RegularPermitDetailsData.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Settings.vb" />
+    <Compile Include="Classes\SpecialPermitDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\SpecialPermitDetailsDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Forms\SpecialPermitEdit.Designer.vb">
+      <DependentUpon>SpecialPermitEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SpecialPermitEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\SpecialPermit.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SpecialPermit.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\SurveyDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Forms\SurveysEdit.Designer.vb">
+      <DependentUpon>SurveysEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SurveysEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraceCategory.vb" />
+    <Compile Include="Classes\ViolationDataClass.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Forms\ViolationsEdit.Designer.vb">
+      <DependentUpon>ViolationsEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ViolationsEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <EmbeddedResource Include="Reports\Bouys.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Bouys.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CDReprint.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CDReprint.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CrystalViewer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CrystalViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CusomerBrowse.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CusomerBrowse.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CustomerEdit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CustomerEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DCLPEdit.resx">
+      <DependentUpon>DCLPEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DCLPMain.resx">
+      <DependentUpon>DCLPMain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\FeeSchedule.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>FeeSchedule.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\HelpForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>HelpForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\LakeAddress.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LakeAddress.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\LakeAddress_ActiveInactive.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LakeAddress_ActiveInactive.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\LateNoticeReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LateNoticeReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\MailingLabels.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MailingLabels.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <SubType>Designer</SubType>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Payments.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Payments.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\PropertyListing.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PropertyListing.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ReferenceEditForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReferenceEditForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RegularPermitEdit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RegularPermitEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\PropMapParcelDoc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PropMapParcelDoc.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\RenewalPermitNotUsed.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RenewalPermitNotUsed.vb</LastGenOutput>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\RenewalPermit2NotUsed.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RenewalPermit2NotUsed.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\RenewalPermit3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RenewalPermit3.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportPicker.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportPicker.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptLaunchRampAndService.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLaunchRampAndService.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SelectCustomer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SelectCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Invoice.resx">
+      <DependentUpon>Invoice.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SpecialPermitEdit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SpecialPermitEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SpecialPermit.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SpecialPermit.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SurveysEdit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SurveysEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ViolationsEdit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ViolationsEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\StickerLetter.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>StickerLetter.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\TypeA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TypeA.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Reports\ReportingData.xsc">
+      <DependentUpon>ReportingData.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\ReportingData.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ReportingData.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reports\ReportingData.xss">
+      <DependentUpon>ReportingData.xsd</DependentUpon>
+    </None>
+    <Content Include="a - Notes on Crystal Reports - READ\Crystal Reports Notes for DCL Permit.txt" />
+    <Content Include="bin\DCLPermits.vshost.exe" />
+    <Content Include="DCLPermits.Core\DNRUtil.cs" />
+    <Content Include="DCLPermits.Core\Models\CustomerData.cs" />
+    <Content Include="DCLPermits.Core\Models\InvoiceData.cs" />
+    <Content Include="DCLPermits.Core\Models\OwnershipData.cs" />
+    <Content Include="DCLPermits.Core\Models\PaymentData.cs" />
+    <Content Include="DCLPermits.Core\Models\PermitData.cs" />
+    <Content Include="DCLPermits.Core\Models\PropertyData.cs" />
+    <Content Include="DCLPermits.Core\Models\RegPermitData.cs" />
+    <Content Include="DCLPermits.Core\Models\RegularPermitDetailData.cs" />
+    <Content Include="DCLPermits.Core\Models\SpecialPermitData.cs" />
+    <Content Include="DCLPermits.Core\Models\SpecialPermitDetailData.cs" />
+    <Content Include="DCLPermits.Core\Models\SurveyData.cs" />
+    <Content Include="DCLPermits.Core\Models\ViolationData.cs" />
+    <Content Include="DCLPermits.Core\Services\CustomerService.cs" />
+    <Content Include="DCLPermits.Core\Services\ICustomerService.cs" />
+    <Content Include="DCLPermits.Core\Services\IInvoiceService.cs" />
+    <Content Include="DCLPermits.Core\Services\InvoiceService.cs" />
+    <Content Include="DCLPermits.Core\Services\IOwnershipService.cs" />
+    <Content Include="DCLPermits.Core\Services\IPaymentService.cs" />
+    <Content Include="DCLPermits.Core\Services\IPermitService.cs" />
+    <Content Include="DCLPermits.Core\Services\IRegularPermitDetailService.cs" />
+    <Content Include="DCLPermits.Core\Services\ISpecialPermitDetailService.cs" />
+    <Content Include="DCLPermits.Core\Services\ISurveyService.cs" />
+    <Content Include="DCLPermits.Core\Services\IViolationService.cs" />
+    <Content Include="DCLPermits.Core\Services\OwnershipService.cs" />
+    <Content Include="DCLPermits.Core\Services\PaymentService.cs" />
+    <Content Include="DCLPermits.Core\Services\PermitService.cs" />
+    <Content Include="DCLPermits.Core\Services\RegularPermitDetailService.cs" />
+    <Content Include="DCLPermits.Core\Services\SpecialPermitDetailService.cs" />
+    <Content Include="DCLPermits.Core\Services\SurveyService.cs" />
+    <Content Include="DCLPermits.Core\Services\ViolationService.cs" />
+    <Content Include="DCLPermits.Web\Program.cs" />
+    <Content Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </Content>
+    <Content Include="Resource\hiking.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.2.0">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 2.0</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Code\" />
+    <Folder Include="Report Copies 2025\Late Notice20250530\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

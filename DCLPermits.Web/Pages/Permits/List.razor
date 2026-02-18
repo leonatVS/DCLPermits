@@ -1,0 +1,48 @@
+@page "/permits/list"
+@inject DCLData.Services.IPermitService PermitService
+
+<h3>Permits</h3>
+<p><a class="btn btn-primary" href="/permits/create">New Permit</a></p>
+
+@if (permits == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (permits.Count == 0)
+{
+    <p><em>No permits found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Key</th><th>DockID</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var p in permits)
+            {
+                <tr>
+                    <td>@p.PermitKey</td>
+                    <td>@p.DockID</td>
+                    <td>
+                        <a class="btn btn-sm btn-secondary" href="/permits/edit/@p.PermitKey">Edit</a>
+                        <button class="btn btn-sm btn-danger" @onclick="() => Delete(p.PermitKey)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<DCLData.PermitData>? permits;
+
+    protected override async Task OnInitializedAsync()
+    {
+        permits = await PermitService.GetAllAsync();
+    }
+
+    private async Task Delete(int id)
+    {
+        await PermitService.DeleteAsync(id);
+        permits = await PermitService.GetAllAsync();
+    }
+}

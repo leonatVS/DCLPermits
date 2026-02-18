@@ -1,0 +1,42 @@
+@page "/surveys/edit/{Id:int}"
+@inject DCLData.Services.ISurveyService SurveyService
+@inject NavigationManager Nav
+@code { [Parameter] public int Id { get; set; } }
+
+<h3>Edit Survey</h3>
+
+@if (item == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="item" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-3">
+            <label class="form-label">Year</label>
+            <InputNumber class="form-control" @bind-Value="item.SurveyYear" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save</button>
+        <a class="btn btn-secondary" href="/surveys/list">Cancel</a>
+    </EditForm>
+}
+
+@code {
+    private DCLData.SurveyData? item;
+
+    protected override async Task OnInitializedAsync()
+    {
+        item = await SurveyService.GetByIdAsync(Id);
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (item != null)
+        {
+            await SurveyService.UpdateAsync(item);
+            Nav.NavigateTo("/surveys/list");
+        }
+    }
+}
